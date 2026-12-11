@@ -1,0 +1,32 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+license = "MIT (Code) / ARR (Assets)"
+
+[[mods]]
+modId = "fzbetools"
+version = "0.1.0"
+displayName = "Fzbe Tools"
+authors = "FreeZBe"
+description = "TaCZ tools for ammo conversion, gun comparison, and weapon modifiers"
+logoFile="logo.png"
+
+[[dependencies."fzbetools"]]
+modId = "forge"
+mandatory = true
+versionRange = "[47,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies."fzbetools"]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1,1.20.2)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies."fzbetools"]]
+modId = "tacz"
+mandatory = true
+versionRange = "[1.2.0,)"
+ordering = "NONE"
+side = "BOTH"

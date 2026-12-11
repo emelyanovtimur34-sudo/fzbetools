@@ -1,0 +1,15 @@
+{
+  "removable_prefixes": [
+    "ammo",
+    "bullet",
+    "cartridge"
+  ],
+  "bullet_types": {
+    "ap": ["ap", "armor_piercing"],
+    "fmj": ["fmj"],
+    "hp": ["hp", "hollow_point"],
+    "tracer": ["tracer"],
+    "incendiary": ["incendiary"]
+  },
+  "auto_numeric_calibers": true
+}
